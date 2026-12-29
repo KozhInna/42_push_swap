@@ -7,6 +7,8 @@ All numbers start in stack `a` and must end up there, smallest on top. Stack `b`
 ## Usage
 
 ```sh
+git clone https://github.com/KozhInna/42_push_swap.git
+cd 42_push_swap
 make
 ./push_swap 3 2 1   # prints: sa, rra
 
